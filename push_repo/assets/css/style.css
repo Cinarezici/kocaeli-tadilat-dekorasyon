@@ -2417,6 +2417,11 @@ ul, ol {
   font-size: 0.82rem;
 }
 
+/* Sabit WhatsApp düğmesi son satırı kapatmasın */
+@media (min-width: 769px) {
+  .footer-bottom { padding-bottom: 64px; }
+}
+
 /* --------------------------------------------------------------------------
    17. Floating Elements & Mobile Conversion Bar
    -------------------------------------------------------------------------- */
